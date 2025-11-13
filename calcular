@@ -1,0 +1,17 @@
+class Pessoa:
+    def __init__(self, nome, ano):
+        #aqui ele pega o nome da pessoa e o ano que nasceu
+        self.nome = nome
+        self.ano = ano
+
+    def calcular_idade(self):
+        # aqui ele pega o ano que vc nasceu menos 2025(ano atual) para descobrir sua idade
+        return 2025 - self.ano
+
+
+#aqui pede seu nome e sua idade para fazer a conta
+nome_digitado = input("Coloque seu nome: ")
+ano_digitado = int(input("Coloque o ano que você nasceu: "))
+
+#aqui e para aparecer o nome e a idade no final
+p = Pessoa(nome_digitado, ano_digitado)
